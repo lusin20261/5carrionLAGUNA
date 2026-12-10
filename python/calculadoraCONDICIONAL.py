@@ -20,7 +20,7 @@ while True:
         num1 = int(num1)
         num2 = input("Ingresa el segundo número")
         num2 = int(num2)
-        print("El resultado de la suma es;" num1 + num2")
+        print("El resultado de la suma es;", num1 + num2)
     elif opción == "2":
         num1 = input("Ingresa el primer numero")
         num1 = int(num1)
@@ -51,3 +51,6 @@ while True:
         num2 = input("Ingresa el segundo número")
         num2 = int(num2)
         print ("El resultado de radiación es :",num1**(1/num2))
+
+
+print("˚₊‧꒰ა 『hasta pronto bye,bye.』 ໒꒱‧₊˚")
